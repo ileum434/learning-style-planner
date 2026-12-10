@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>나의 학습 전략 플래너 | 교육의 이해 2-1</title>
+  <meta name="description" content="학습의 관점과 학습 스타일·전략을 배우고, 나에게 맞는 학습 계획을 세워 7일간 실천·기록하는 수업용 웹앱" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#/" class="brand">
+        <span class="brand-mark">学</span>
+        <span class="brand-text">나의 학습 전략 플래너<small>교육의 이해 · 학습의 다양한 관점과 전략</small></span>
+      </a>
+      <div class="who" id="who"></div>
+    </div>
+    <nav class="tabs" id="tabs">
+      <a href="#/" data-route="">홈</a>
+      <a href="#/diagnose" data-route="diagnose"><b>1</b>학습 스타일 진단</a>
+      <a href="#/learn" data-route="learn"><b>2</b>개념 카드</a>
+      <a href="#/quiz" data-route="quiz"><b>3</b>퀴즈·오답노트</a>
+      <a href="#/cases" data-route="cases"><b>4</b>모둠 사례 분석</a>
+      <a href="#/plan" data-route="plan"><b>5</b>나의 학습 계획서</a>
+      <a href="#/planner" data-route="planner"><b>6</b>7일 플래너·성찰</a>
+      <a href="#/teacher" data-route="teacher" class="teacher-tab">교사용</a>
+    </nav>
+  </header>
+
+  <main id="app" class="container" aria-live="polite"></main>
+
+  <footer class="footer">
+    <p>기록은 이 기기의 브라우저에만 저장됩니다. 다른 기기에서 이어 하려면 <a href="#/">홈</a>에서 ‘기록 파일 내보내기’를 이용하세요.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
